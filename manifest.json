@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Doug's Just-Do-It App",
+  "version": "1.0",
+  "description": "Todo list with sync to phone",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Just-Do-It"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://192.168.5.227:3000/*"
+  ]
+}
